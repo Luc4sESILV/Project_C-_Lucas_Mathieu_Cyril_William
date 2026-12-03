@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Project_C++_Lucas_Mathieu_Cyril_William/Project_C++_Lucas_Mathieu_Cyril_William.vcxproj" />
+</Solution>
