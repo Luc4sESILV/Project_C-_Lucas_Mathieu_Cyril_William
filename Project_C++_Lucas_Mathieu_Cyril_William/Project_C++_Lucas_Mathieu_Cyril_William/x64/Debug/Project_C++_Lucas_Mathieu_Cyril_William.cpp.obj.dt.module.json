@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\Project_C++_Lucas_Mathieu_Cyril_William.obj",
+            "outputs": [
+                "x64\\Debug\\Project_C++_Lucas_Mathieu_Cyril_William.cpp.obj.dt.module.json",
+                "x64\\Debug\\Project_C++_Lucas_Mathieu_Cyril_William.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
