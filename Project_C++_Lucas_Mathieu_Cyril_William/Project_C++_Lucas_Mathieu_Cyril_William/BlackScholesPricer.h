@@ -1,23 +1,24 @@
-#ifndef BLACK_SCHOLES_PRICER_H
-#define BLACK_SCHOLES_PRICER_H
+#pragma once
 
 #include "EuropeanVanillaOption.h"
+#include "EuropeanDigitalOption.h"
 
 class BlackScholesPricer {
-private:
-    EuropeanVanillaOption* option; // Stocké par pointeur car la classe est abstraite
-    double asset_price;
-    double interest_rate;
-    double volatility;
-
 public:
-    BlackScholesPricer(EuropeanVanillaOption* option, double asset_price, double interest_rate, double volatility);
-
+    BlackScholesPricer(EuropeanVanillaOption* option, double asset_price,
+                       double interest_rate, double volatility);
+    BlackScholesPricer(EuropeanDigitalOption* option, double asset_price,
+                       double interest_rate, double volatility);
 
     double operator()() const;
-
     double delta() const;
 
+private:
+    double _expiry;
+    double _strike;
+    bool _isCall;
+    bool _isDigital;
+    double _asset_price;
+    double _interest_rate;
+    double _volatility;
 };
-
-#endif
