@@ -1,31 +1,37 @@
-#ifndef CRR_PRICER_H
-#define CRR_PRICER_H
+#pragma once
 
 #include "BinaryTree.h"
 #include "Option.h"
 
 class CRRPricer {
-private:
-    Option* _option; // Non-owning: the option must outlive the pricer.
-    int _depth;
-    double _asset_price;
-    double _up;
-    double _down;
-    double _interest_rate; // R is a return PER STEP, not an annual rate.
-    double _probability;
-    BinaryTree<double> _tree;
-    bool _computed;
-
-    double assetPrice(int n, int i) const;
-    double closedFormPrice() const;
-
 public:
     CRRPricer(Option* option, int depth, double asset_price,
               double up, double down, double interest_rate);
 
-    void compute();
-    double get(int n, int i);
-    double operator()(bool closed_form = false);
-};
+    // Initialise U, D et R comme approximation du modele de Black-Scholes.
+    CRRPricer(Option* option, int depth, double asset_price,
+              double r, double volatility);
 
-#endif
+    void compute();
+
+    // H(n, i) : valeur de l'option au pas n, noeud i.
+    double get(int n, int i);
+
+    // Condition d'exercice anticipe (options americaines uniquement).
+    bool getExercise(int n, int i);
+
+    double operator()(bool closed_form = false);
+
+private:
+    Option* _option;
+    int _depth;
+    double _asset_price;
+    double _up;
+    double _down;
+    double _interest_rate;
+    bool _computed;
+    BinaryTree<double> _tree;
+    BinaryTree<bool> _exercise;
+
+    double stockPrice(int n, int i) const;
+};
