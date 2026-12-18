@@ -1,17 +1,19 @@
 #include "AsianPutOption.h"
 
-#include <algorithm>
-#include <cmath>
 #include <stdexcept>
-#include <utility>
 
-AsianPutOption::AsianPutOption(std::vector<double> time_steps, double strike)
-    : AsianOption(std::move(time_steps)), _strike(strike) {
-    if (!std::isfinite(strike) || strike < 0.0) {
-        throw std::invalid_argument("Strike must be finite and nonnegative");
+AsianPutOption::AsianPutOption(const std::vector<double>& timeSteps, double strike)
+    : AsianOption(timeSteps), _strike(strike)
+{
+    if (strike < 0.0) {
+        throw std::invalid_argument("AsianPutOption: strike must be nonnegative");
     }
 }
 
-double AsianPutOption::payoff(double z) const {
-    return std::max(_strike - z, 0.0);
+double AsianPutOption::payoff(double z) const
+{
+    if (_strike >= z) {
+        return _strike - z;
+    }
+    return 0.0;
 }
