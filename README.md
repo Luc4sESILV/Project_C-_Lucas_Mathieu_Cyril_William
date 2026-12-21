@@ -23,6 +23,3 @@ Le projet nécessite la charge de travail **Développement Desktop en C++** et u
 
 - [README_TESTS.md](README_TESTS.md) — description des tests unitaires et de leur exécution.
 - [README_DEMOS.md](README_DEMOS.md) — contenu des deux démonstrations et interprétation des sorties.
-- [COMPARISON_REPORT.md](COMPARISON_REPORT.md) — comparaison des fichiers sources des archives d'origine.
-
-Les tests Monte-Carlo et asiatiques sont intégrés aux modules unitaires existants. Les démonstrations Monte-Carlo sont intégrées aux démonstrations pricing et cohérence : aucun menu autonome supplémentaire n'est ajouté.
