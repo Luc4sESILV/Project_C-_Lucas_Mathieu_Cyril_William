@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="C++_Project_Options_Pricing/C++_Project_Options_Pricing.vcxproj" Id="6d050e9f-6ddc-4c0c-a99e-09cf81bc7872" />
+</Solution>
