@@ -17,11 +17,11 @@ Le projet nécessite la charge de travail **Développement Desktop en C++** et u
 - `1` : démonstration pricing (Black-Scholes, CRR, options américaines, Monte-Carlo et options asiatiques).
 - `2` : démonstration de cohérence financière (relations de pricing et contrôles Monte-Carlo).
 - `3` : exécution de l'ensemble des tests unitaires.
-
-Les fichiers tests et démos sont contenus dans le même dossier "OptionsPricing_VisualStudio_Complete_FINAL".
 - `0` : quitter.
 
 ## Documentation détaillée
 
 - [README_TESTS.md](README_TESTS.md) — description des tests unitaires et de leur exécution.
 - [README_DEMOS.md](README_DEMOS.md) — contenu des deux démonstrations et interprétation des sorties.
+
+Les fichiers tests et démos sont contenus dans le même dossier "OptionsPricing_VisualStudio_Complete_FINAL".
