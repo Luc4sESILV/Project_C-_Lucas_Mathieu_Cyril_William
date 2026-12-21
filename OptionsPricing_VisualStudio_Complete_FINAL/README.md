@@ -1,10 +1,11 @@
 # Options Pricing — C++ / Visual Studio
 
-Projet C++17 de pricing d'options européennes, digitales, américaines et asiatiques, avec arbres binomiaux CRR, Black-Scholes et simulations Monte-Carlo.
+Projet C++ de pricing d'options européennes, digitales, américaines et asiatiques, avec arbres binomiaux CRR, Black-Scholes et simulations Monte-Carlo.
 
-## Démarrer dans Visual Studio
+## Guide de lancement
 
-1. Ouvrir `C___Project_Options_Pricing.slnx` (ou `OptionsPricing.sln`).
+1. Ouvrir le dossier "OptionsPricing_VisualStudio_Complete_FINAL".
+1. Ouvrir `C___Project_Options_Pricing.slnx` dans Visual Studio.
 2. Sélectionner `Debug | x64`.
 3. Compiler avec `Ctrl+Maj+B`.
 4. Exécuter sans débogage avec `Ctrl+F5`.
@@ -24,4 +25,4 @@ Le projet nécessite la charge de travail **Développement Desktop en C++** et u
 - [README_DEMOS.md](README_DEMOS.md) — contenu des deux démonstrations et interprétation des sorties.
 - [COMPARISON_REPORT.md](COMPARISON_REPORT.md) — comparaison des fichiers sources des archives d'origine.
 
-Les tests Monte-Carlo et asiatiques sont intégrés aux modules unitaires existants. Les démonstrations Monte-Carlo sont intégrées aux démonstrations pricing et cohérence : aucun menu autonome supplémentaire n'est ajouté.
+Les fichiers Démos et Tests sont contenus dans le même dossier "OptionsPricing_VisualStudio_Complete_FINAL".
